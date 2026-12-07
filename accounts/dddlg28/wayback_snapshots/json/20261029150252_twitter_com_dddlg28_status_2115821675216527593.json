@@ -1,0 +1,122 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757979305379041280",
+    "conversation_id": "2115821675216527593",
+    "created_at": "2026-10-29T15:02:52.000Z",
+    "display_text_range": [
+      0,
+      141
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T16:02:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115821675216527593"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2115821675216527593",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "你们夫妻两个对我好过吗，喝多了给我弹视频说想我，想没想过自己怎么对我的，初中我就被逼去打小时工，被软禁在家里直到高中，不去打工就没有出门的机会，把我反锁在家钥匙没收。大学一个月给我800生活费，毕业后我立马就搬出来自己活了我一分钱没再拿你们的，现在有脸问我为什么不想你们为什么不回家"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757979305379041280",
+        "conversation_id": "2115821675216527593",
+        "created_at": "2026-10-29T15:02:52.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T16:02:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115821675216527593"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115821675216527593",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你们夫妻两个对我好过吗，喝多了给我弹视频说想我，想没想过自己怎么对我的，初中我就被逼去打小时工，被软禁在家里直到高中，不去打工就没有出门的机会，把我反锁在家钥匙没收。大学一个月给我800生活费，毕业后我立马就搬出来自己活了我一分钱没再拿你们的，现在有脸问我为什么不想你们为什么不回家"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-15T04:05:14.000Z",
+        "description": "此账号发表的所有言论，意在取悦自己和自洽，并通过文字或图片强制干预他人的思想，如果翻阅之后出现不适等症状，恭喜你，你怀了我的孩子",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/zssl29",
+                "end": 23,
+                "expanded_url": "http://t.me/zssl29",
+                "start": 0,
+                "url": "https://t.co/qHlW9k3DcX"
+              }
+            ]
+          }
+        },
+        "id": "1757979305379041280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115821675216527593",
+        "name": "Shiori",
+        "pinned_tweet_id": "2032875772025909459",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757979305379041280/1789456746",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108195949080457216/fxeUrZJl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 355,
+          "following_count": 247,
+          "like_count": 557,
+          "listed_count": 1,
+          "media_count": 35,
+          "tweet_count": 192
+        },
+        "url": "https://t.co/qHlW9k3DcX",
+        "username": "dddlg28",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

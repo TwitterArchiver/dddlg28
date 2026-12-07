@@ -1,0 +1,208 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128196506868158464"
+      ]
+    },
+    "author_id": "1757979305379041280",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2128196517660119475",
+    "created_at": "2026-12-02T18:36:04.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T19:36:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128196517660119475"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/9zfiJuGQ1k",
+          "end": 57,
+          "expanded_url": "https://x.com/dddlg28/status/2128196517660119475/photo/1",
+          "media_key": "3_2128196506868158464",
+          "start": 34,
+          "url": "https://t.co/9zfiJuGQ1k"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128196517660119475",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128196506868158464"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我怀疑大麻根本不会上瘾（？\n卷大麻的过程才上瘾，动手操作时会很开心 https://t.co/9zfiJuGQ1k"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2128196506868158464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYjfcoQakAAJfv7.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128196506868158464"
+          ]
+        },
+        "author_id": "1757979305379041280",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2128196517660119475",
+        "created_at": "2026-12-02T18:36:04.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T19:36:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128196517660119475"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9zfiJuGQ1k",
+              "end": 57,
+              "expanded_url": "https://x.com/dddlg28/status/2128196517660119475/photo/1",
+              "media_key": "3_2128196506868158464",
+              "start": 34,
+              "url": "https://t.co/9zfiJuGQ1k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128196517660119475",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128196506868158464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我怀疑大麻根本不会上瘾（？\n卷大麻的过程才上瘾，动手操作时会很开心 https://t.co/9zfiJuGQ1k"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-15T04:05:14.000Z",
+        "description": "此账号发表的所有言论，意在取悦自己和自洽，并通过文字或图片强制干预他人的思想，如果翻阅之后出现不适等症状，恭喜你，你怀了我的孩子\n骂我先骂@gold_bihu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 69,
+                "username": "gold_bihu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/zssl29",
+                "end": 23,
+                "expanded_url": "http://t.me/zssl29",
+                "start": 0,
+                "url": "https://t.co/qHlW9k4b2v"
+              }
+            ]
+          }
+        },
+        "id": "1757979305379041280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128196517660119475",
+        "name": "Shiori",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757979305379041280/1789456746",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117269073923108864/7c85aB2a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 349,
+          "following_count": 242,
+          "like_count": 575,
+          "listed_count": 1,
+          "media_count": 42,
+          "tweet_count": 222
+        },
+        "url": "https://t.co/qHlW9k4b2v",
+        "username": "dddlg28",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

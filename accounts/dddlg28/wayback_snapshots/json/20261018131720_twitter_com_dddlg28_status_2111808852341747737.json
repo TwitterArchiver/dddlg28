@@ -1,0 +1,181 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111808840597721088"
+      ]
+    },
+    "author_id": "1757979305379041280",
+    "conversation_id": "2111808852341747737",
+    "created_at": "2026-10-18T13:17:20.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T14:17:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111808852341747737"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/KtxRdzhpmR",
+          "end": 37,
+          "expanded_url": "https://x.com/dddlg28/status/2111808852341747737/photo/1",
+          "media_key": "3_2111808840597721088",
+          "start": 14,
+          "url": "https://t.co/KtxRdzhpmR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111808852341747737",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111808840597721088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "老公给买的睡衣，甜甜甜…… https://t.co/KtxRdzhpmR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111808840597721088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6m86FbUAASR9k.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111808840597721088"
+          ]
+        },
+        "author_id": "1757979305379041280",
+        "conversation_id": "2111808852341747737",
+        "created_at": "2026-10-18T13:17:20.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T14:17:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111808852341747737"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KtxRdzhpmR",
+              "end": 37,
+              "expanded_url": "https://x.com/dddlg28/status/2111808852341747737/photo/1",
+              "media_key": "3_2111808840597721088",
+              "start": 14,
+              "url": "https://t.co/KtxRdzhpmR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111808852341747737",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111808840597721088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "老公给买的睡衣，甜甜甜…… https://t.co/KtxRdzhpmR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-15T04:05:14.000Z",
+        "description": "电子烟有售\n诗织神一样降临\n备用号@dlgsq0701",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 27,
+                "start": 17,
+                "username": "dlgsq0701"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/zssl29",
+                "end": 23,
+                "expanded_url": "http://t.me/zssl29",
+                "start": 0,
+                "url": "https://t.co/qHlW9k4b2v"
+              }
+            ]
+          }
+        },
+        "id": "1757979305379041280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111808852341747737",
+        "name": "Shiori",
+        "pinned_tweet_id": "2032875772025909459",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757979305379041280/1789456746",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108195949080457216/fxeUrZJl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 357,
+          "following_count": 239,
+          "like_count": 549,
+          "listed_count": 1,
+          "media_count": 49,
+          "tweet_count": 209
+        },
+        "url": "https://t.co/qHlW9k4b2v",
+        "username": "dddlg28",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
